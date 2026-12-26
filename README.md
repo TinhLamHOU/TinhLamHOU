@@ -15,7 +15,6 @@
 - 🎓 Sinh viên **Khoa Công nghệ Thông tin – Trường Đại học Mở Hà Nội (FITHOU)**
 - 🔧 Kỹ thuật viên **phần cứng PC & laptop** tự do (lắp ráp, nâng cấp, sửa chữa, tối ưu tản nhiệt)
 - 💻 Đam mê vọc vạch **multi-boot đa hệ điều hành**, tinh chỉnh BIOS/UEFI & dòng lệnh
-- 📚 Đang học: Lập trình hướng đối tượng (**C++ / Java**), **Git** và quy trình phát triển phần mềm
 
 ---
 
@@ -37,23 +36,10 @@
   <img src="https://img.shields.io/badge/Fish_Shell-4AAE47?style=for-the-badge&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
   <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
 </p>
 
 ---
-
-### 📊 Thống kê GitHub
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=TinhLamHOU&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=0d1117" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TinhLamHOU&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=0d1117" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TinhLamHOU&theme=catppuccin-mocha&hide_border=true&background=0d1117" />
-</div>
-
 <!-- Banner lượn sóng kết thúc -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1793d1,100:1e1e2e&height=100&section=footer" />
