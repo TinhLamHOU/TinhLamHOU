@@ -5,7 +5,7 @@
 
 <!-- Dòng chữ chạy động -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Sinh+vi%C3%AAn+Khoa+CNTT+-+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+M%E1%BB%9F+H%C3%A0+N%E1%BB%99i+(FITHOU);PC+Hardware+%26+System+Tinkerer;Windows+%E2%80%A2+%E2%80%A2+Ubuntu+%E2%80%A2+macOS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Sinh+vi%C3%AAn+Khoa+CNTT+-+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+M%E1%BB%9F+H%C3%A0+N%E1%BB%99i+(FITHOU);PC+Hardware+%26+System+Tinkerer;Windows+%E2%80%A2+Ubuntu+%E2%80%A2+macOS" alt="Typing SVG" />
 </div>
 
 <br/>
