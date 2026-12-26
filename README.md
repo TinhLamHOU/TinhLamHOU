@@ -13,8 +13,8 @@
 ### 🧑‍💻 Về bản thân mình
 
 - 🎓 Sinh viên **Khoa Công nghệ Thông tin – Trường Đại học Mở Hà Nội (FITHOU)**
-- 🔧 Kỹ thuật viên **phần cứng PC & laptop** tự do (lắp ráp, nâng cấp, sửa chữa, tối ưu tản nhiệt)
-- 💻 Đam mê vọc vạch **multi-boot đa hệ điều hành**, tinh chỉnh BIOS/UEFI & dòng lệnh
+- 🔧 Kỹ thuật viên **phần cứng PC & laptop** tự do
+- 💻 Đam mê vọc vạch **multi-boot đa hệ điều hành**, tinh chỉnh mọi thứ trên máy tính
 
 ---
 
