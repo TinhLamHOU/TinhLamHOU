@@ -1,11 +1,11 @@
-<!-- Banner lượn sóng mở đầu -->
+<!-- Banner mở đầu -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:1793d1&height=180&section=header&text=Hi%2C%20I'm%20L%C3%A2m%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=IT%20Student%20%40%20FITHOU%20%E2%80%A2%20PC%20Hardware%20%26%20Multi-OS%20Enthusiast&descAlignY=58&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:1793d1&height=160&section=header&text=Nguy%E1%BB%85n%20T%C3%B9ng%20L%C3%A2m&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=TinhLamHOU%20%E2%80%A2%20IT%20Student%20%40%20FITHOU&descAlignY=62&descSize=16" />
 </div>
 
 <!-- Dòng chữ chạy động -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Sinh+vi%C3%AAn+Khoa+CNTT+-+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+M%E1%BB%9F+H%C3%A0+N%E1%BB%99i+(FITHOU);Windows+%E2%80%A2+Arch+Linux+(Hyprland)+%E2%80%A2+Ubuntu+%E2%80%A2+macOS;Freelance+PC+Builder+%26+System+Tinkerer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Sinh+vi%C3%AAn+Khoa+CNTT+-+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+M%E1%BB%9F+H%C3%A0+N%E1%BB%99i+(FITHOU);PC+Hardware+%26+System+Tinkerer;Windows+%E2%80%A2+Arch+Linux+(Hyprland)+%E2%80%A2+Ubuntu+%E2%80%A2+macOS" alt="Typing SVG" />
 </div>
 
 <br/>
