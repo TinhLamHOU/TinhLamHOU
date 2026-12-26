@@ -14,7 +14,7 @@
 
 - 🎓 **IT Student** @ **FITHOU** (Hanoi Open University)
 - 🔧 **PC & Laptop Hardware Technician** — lắp ráp, chẩn đoán & tối ưu phần cứng
-- 💻 **Multi-OS Tinkerer** — Windows, Arch Linux (Hyprland), Ubuntu & OpenCore macOS
+- 💻 **Multi-OS Tinkerer** — Windows, Ubuntu & OpenCore macOS
 - 🛠️ Thích làm chủ cả phần cứng lẫn hệ điều hành trước khi đi sâu vào phần mềm
 
 ### 💻 Hệ điều hành & Môi trường làm việc
