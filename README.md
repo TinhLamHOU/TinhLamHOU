@@ -22,7 +22,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arch_Linux_(Hyprland)-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Ubuntu_(GNOME)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/macOS_(OpenCore)-000000?style=for-the-badge&logo=apple&logoColor=white" />
 </p>
