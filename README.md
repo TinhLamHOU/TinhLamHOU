@@ -12,11 +12,10 @@
 
 ### 🧑‍💻 Về bản thân mình
 
-- 🎓 Sinh viên **Khoa Công nghệ Thông tin – Trường Đại học Mở Hà Nội (FITHOU)**
-- 🔧 Kỹ thuật viên **phần cứng PC & laptop** tự do
-- 💻 Đam mê vọc vạch **multi-boot đa hệ điều hành**, tinh chỉnh mọi thứ trên máy tính
-
----
+- 🎓 **IT Student** @ **FITHOU** (Hanoi Open University)
+- 🔧 **PC & Laptop Hardware Technician** — lắp ráp, chẩn đoán & tối ưu phần cứng
+- 💻 **Multi-OS Tinkerer** — Windows, Arch Linux (Hyprland), Ubuntu & OpenCore macOS
+- 🛠️ Thích làm chủ cả phần cứng lẫn hệ điều hành trước khi đi sâu vào phần mềm
 
 ### 💻 Hệ điều hành & Môi trường làm việc
 
